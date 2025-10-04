@@ -1,0 +1,33 @@
+{
+  "name": "node-web-app",
+  "version": "1.0.0",
+  "description": "Node.js Web Application Template",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jehaverlack/node-web-app.git"
+  },
+  "author": "John Haverlack (info@appliedbitlogistic.io)",
+  "copyright": "2025 John Haverlack",
+  "license": "MIT",
+  "license_url":"https://opensource.org/license/MIT",
+  "bugs": {
+    "url": "https://github.com/jehaverlack/node-web-app/issues"
+  },
+  "homepage": "https://github.com/jehaverlack/node-web-app/",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "better-sqlite3": "^12.2.0",
+    "bootstrap": "^5.3.7",
+    "csv-parse": "^5.6.0",
+    "express": "^5.1.0",
+    "marked": "^15.0.11",
+    "node-fetch": "^3.3.2",
+    "uuidv4": "^6.2.13",
+    "yargs": "^18.0.0"
+  }
+}

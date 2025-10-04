@@ -1,0 +1,17 @@
+{
+    "enabled": true,
+    "debug":{
+        "reset_db": true
+    },
+    "db_path": "SQLITE/nwa.db",
+    "timeout_ms": 10000,
+    "schema":{
+        "demo": {
+            "id": "INTEGER PRIMARY KEY AUTOINCREMENT",
+            "name": "TEXT",
+            "description": "TEXT",
+            "created_at": "TIMESTAMP", 
+            "updated_at": "TIMESTAMP"
+          }
+    }
+}

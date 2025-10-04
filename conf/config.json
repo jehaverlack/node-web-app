@@ -1,0 +1,21 @@
+{
+    "dirs": {
+        "base": "DIRNAME/../..",
+        "app": "BASE/app",
+        "modules": "APP/modules",
+        "logs": "BASE/logs",
+        "data": "BASE/data",
+        "sqlite": "DATA/sqlite3",
+        "meta": "BASE/meta",
+        "conf": "BASE/conf",
+        "secrets": "CONF/secrets",
+        "html": "BASE/html"
+    },
+    "security": {
+        "bind_ip_addrs": ["127.0.0.1"]
+    },
+    "modules": {
+        "sqlite3": {},
+        "web": {}
+    }
+}
